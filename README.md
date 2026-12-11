@@ -9,6 +9,7 @@
 ## Building
 
 - **Sonmai**
+- **[Bagang](https://github.com/quiet-node/bagang)**
 
 ## Archived Work
 - **[Thuki](https://github.com/quiet-node/thuki)** - Opensource Context-aware floating secretary powered fully locally by Ollama
