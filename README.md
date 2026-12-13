@@ -10,6 +10,7 @@
 
 - **Sonmai**
 - **[Bagang](https://github.com/quiet-node/bagang)**
+- **[Kexat](https://github.com/quiet-node/kexat)**
 
 ## Archived Work
 - **[Thuki](https://github.com/quiet-node/thuki)** - Opensource Context-aware floating secretary powered fully locally by Ollama
